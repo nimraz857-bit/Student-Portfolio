@@ -2,6 +2,7 @@ Name: Nimrah zahid
 Program: BS Computer Science 
 University: Sir Syed University of Engineering and Technology
 Semester: 1st
+Department: Computer Science
 Career Goal: To become a skilled software developer
 MY SKILLS
 
