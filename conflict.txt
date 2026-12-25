@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 My favourite colour is green.
+=======
+My favourite colour is red.
+>>>>>>> conflict-branch
